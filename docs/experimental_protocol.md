@@ -1,6 +1,6 @@
 # Experimental Protocol
 
-This document expands on Table 1 and Remark 1 of the accompanying paper, for anyone reproducing the four pre-registered experiments independently.
+This document expands on Table 1 and Remark 1 of the accompanying paper, for anyone reproducing the four experiments planned in advance independently.
 
 ## Hardware and software configuration
 
@@ -28,7 +28,7 @@ Exact per-run sampling temperature, context window, random seeds, and the full p
 
 Rather than publish placeholder or misleading single values for these parameters, the exact per-experiment configuration is tracked in the validation logs referenced by each CSV file in `data/` (see each file's accompanying notes). If you are attempting to reproduce a specific experiment, consult the corresponding data file first.
 
-## Pre-registered experiments
+## Experiments planned in advance
 
 | Code | Name | What it measures |
 |---|---|---|
@@ -45,6 +45,6 @@ Five modules, executed in order:
 2. **Fisher sensitivity estimation** — applies the closed-form λ_max approximation (paper Eq. 1) to each step's top-K distribution.
 3. **FPT alarm computation** — smooths the λ_max trajectory and detects the first step at which it crosses a calibrated threshold τ.
 4. **Γ_κ intervention** — truncates generation a fixed number of tokens after the alarm fires, parameterized by aggressiveness percentile κ.
-5. **Orchestration** — runs the above across all twelve models for each of the four pre-registered experiments and aggregates results into the `data/` CSVs.
+5. **Orchestration** — runs the above across all twelve models for each of the four experiments planned in advance and aggregates results into the `data/` CSVs.
 
 See `src/` for the corresponding module implementations.

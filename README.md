@@ -19,7 +19,7 @@ This repository is the companion data/code release referenced in the empirical p
 | Directory | Contents |
 |---|---|
 | `src/` | Five-module pipeline: logprob extraction → Fisher sensitivity estimation → FPT alarm → intervention → orchestration |
-| `data/` | CSV outputs for the four pre-registered experiments (stability, correlation, early-warning, intervention) and the calibration-drift measurement |
+| `data/` | CSV outputs for the four experiments planned in advance (stability, correlation, early-warning, intervention) and the calibration-drift measurement |
 | `docs/` | Experimental protocol, data dictionary, and known limitations (including the E1 oracle-circularity caveat — see below) |
 
 ## Headline results

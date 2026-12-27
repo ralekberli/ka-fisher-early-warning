@@ -34,7 +34,7 @@ This is identified as a priority item for follow-up work: re-running E1 against 
 
 ## 6. Negative result: resampling-based correction
 
-In separate testing (not part of the four pre-registered experiments E1/E3/E6/E7), resampling-based correction triggered by the same early-warning alarm produced a **0% measured reduction** in hallucination rate. We interpret this as evidence that converting an early-warning signal into an actual quality improvement — rather than the truncation studied in E3 — likely requires a structured fallback path (retrieval, summarization, or explicit abstention) rather than naive retry. This remains open work and is not implemented in this repository.
+In separate testing (not part of the four experiments E1/E3/E6/E7 planned in advance), resampling-based correction triggered by the same early-warning alarm produced a **0% measured reduction** in hallucination rate. We interpret this as evidence that converting an early-warning signal into an actual quality improvement — rather than the truncation studied in E3 — likely requires a structured fallback path (retrieval, summarization, or explicit abstention) rather than naive retry. This remains open work and is not implemented in this repository.
 
 ## 7. Generalizability of the threshold drift
 
