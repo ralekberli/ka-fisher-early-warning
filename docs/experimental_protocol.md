@@ -1,6 +1,6 @@
 # Experimental Protocol
 
-This document expands on Table 1 and Remark 1 of the accompanying paper, for anyone reproducing the four experiments planned in advance independently.
+This document expands on Table 1 and Remark 1 of the accompanying paper, for anyone independently reproducing the four experiments planned in advance.
 
 ## Hardware and software configuration
 
