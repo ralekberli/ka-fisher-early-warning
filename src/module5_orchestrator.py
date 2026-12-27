@@ -1,7 +1,7 @@
 """
 module5_orchestrator.py
 
-Orchestrates modules 0-4 across the four pre-registered experiments
+Orchestrates modules 0-4 across the four experiments planned in advance
 (E7 stability, E1 correlation, E6 early-warning, E3 intervention) and
 writes results into the data/ CSV schema documented in
 docs/data_dictionary.md.
